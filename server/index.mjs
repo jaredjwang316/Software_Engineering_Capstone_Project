@@ -82,7 +82,8 @@ function startServerProcess(project) {
     serverProcess = cp.spawn("lean", ["--server"], { cwd: projectPath })
   } else {
     console.info("Running with Bubblewrap container.")
-    serverProcess = cp.spawn("./bubblewrap.sh", [projectPath], { cwd: __dirname })
+    //serverProcess = cp.spawn("./bubblewrap.sh", [projectPath], { cwd: __dirname })
+    serverProcess = cp.spawn("bash", ["./bubblewrap.sh", projectPath], { cwd: __dirname })
   }
 
   // serverProcess.stdout.on('data', (data) => {

@@ -10,7 +10,7 @@ import pg from 'pg';
 import { PGUSER, PGDATABASE, PGPASSWORD, PGPORT } from '$env/static/private';
 
 // const PGHOST = fs.readFileSync('/data/IP', 'utf-8').trim();
-const PGHOST = "jared-lemma.cvkau8oio5je.us-east-2.rds.amazonaws.com";
+const PGHOST = "lemma.cngm8486yaay.us-east-2.rds.amazonaws.com";
 
 /**
  * Creates a Postgres client pool for managing connections to the PostgreSQL database.
